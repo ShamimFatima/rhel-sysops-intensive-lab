@@ -1,0 +1,12 @@
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+id_ed25519.pub
+known_hosts
+storage.env
+*.log
+__pycache__/
+disks/*.img
